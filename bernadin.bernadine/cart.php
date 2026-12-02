@@ -33,27 +33,23 @@ $cart_items = getCartItems();
 	<div class="container">
 		<div class="card soft">
 			<h1>Your Shopping Cart</h1>
-
+		</div>
 			<div class="grid gap">
-				<div class="col-xs-12 col-md-6">
+				<div class="col-6">
 					<div class="card soft">
 						<?= array_reduce($cart_items,'cartListTemplate') ?>
 					</div>
 				</div>
 
-				<div class="col-xs-12 col-md-6">
+				<div class="col-6">
 					<div class="card soft flat">
 						<?= cartTotals() ?>
 					</div>
 				</div>
-				</div>
+			</div>
             		<a href="product_list.php">Continue Shopping</a>
 
             		<a href="checkout.php">Proceed to Checkout</a>
-           		 </div>
-
-			</div>
-		</div>
-	
+    </div>
 </body>
 </html>
