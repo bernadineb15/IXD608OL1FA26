@@ -44,7 +44,7 @@ include_once "parts/templates.php";
 			<div class="form-control">
 				<div class="card dark">
 				<div class="display-flex flex-wrap">
-				<div class="flex-stretch display-flex">
+				<div class="flex-stretch display-flex flex-wrap">
 					<div class="flex-none">
 						<button data-filter="category" data-value="" type="button" class="form-button">All</button>
 					</div>

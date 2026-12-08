@@ -63,7 +63,7 @@ $image_elements = array_reduce($images, function($r, $o) {
 
     <div class="container">
 
-        <div class="grid gap">
+        <div class="grid gap product-detail-grid">
 
             <div class="col-md-9">
 
