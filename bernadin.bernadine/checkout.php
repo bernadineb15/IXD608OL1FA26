@@ -128,22 +128,38 @@ $cart_items = getCartItems();
 
                             <h2>Payment</h2>
 
-                            <p>
-                                This is a demonstration checkout.
-                                No payment will be processed.
-                            </p>
+                            <form>
+                                <div class="form-control">
+                                    <label for="payment-name" class="form-label">Full Name</label>
+                                    <input id="payment-name" type="text" placeholder="Name" class="form-input">
+                                </div>
 
-                            <div class="form-control">
-                                <label for="payment-method">Payment Method</label>
-                                <select
-                                    id="payment-method"
-                                    name="payment_method"
-                                    class="form-select"
-                                    required>
-                                    <option value="">Select Payment Method</option>
-                                    <option value="demo">Demo Payment</option>
-                                </select>
-                            </div>
+                                <div class="form-control">
+                                    <label for="payment-number" class="form-label">Card Number</label>
+                                    <input type="payment-numbe" type="text" placeholder="####-####-####-####" class="form-input">
+                                </div>
+
+                                <div class="form-control">
+                                    <div class="grid gap">
+                                        <div class="col-6">
+                                            <label for="payment-exp" class="form-label">Expiration</label>
+                                            <input type="payment-exp" type="text" placeholder="MM/YYYY" class="form-input">
+                                        </div>
+
+                                        <div class="col-6">
+                                            <label for="payment-cvv" class="form-label">CVV</label>
+                                            <input type="payment-cvv" type="text" placeholder="CVV" class="form-input">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-control">
+                                    <label for="payment-zip" class="form-label">Zip Code</label>
+                                    <input type="payment-zip" type="text" placeholder="Zip Code" class="form-input">
+                                </div>
+                            </form>
+
+
 
                             <button type="submit" class="form-button">
                                 Place Order
