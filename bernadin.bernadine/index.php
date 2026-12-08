@@ -27,22 +27,16 @@ include_once "lib/php/functions.php"
 
 	<main>
 
-    <section class="hero">
-        <h1>Dearly Designed</h1>
+   <section class="home-hero">
+            <img src="img/opening.jpg" alt="Floral invitation design">
 
-        <p>Make every moment special with
-        personalized invitations.</p>
-
-        <a href="product_list.php">Shop Invitations</a>
-    </section>
-
-    <section class="featured">
-        <h2>Designed Just for You</h2>
-
-        <p>Explore invitations made to celebrate
-        life's special moments.</p>
-
-        <a href="product_list.php">Explore Our Collection</a>
+            <div class="hero-content">
+                <h1>Dearly Designed</h1>
+                <p>Make every moment special with invitations designed just for you.</p>
+                <a href="product_list.php" class="home-button">
+                    Explore Invitations
+                </a>
+            </div>
     </section>
 
 	</main>

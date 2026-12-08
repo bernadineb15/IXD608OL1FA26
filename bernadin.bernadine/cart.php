@@ -8,6 +8,7 @@ include_once "parts/templates.php";
 //$cart_product = cartItemById($_GET['id']);
 
 $cart_items = getCartItems();
+$cart = getCart();
 
 //print_p($product);
 
@@ -34,6 +35,10 @@ $cart_items = getCartItems();
 		<div class="card soft">
 			<h1>Your Shopping Cart</h1>
 		</div>
+		<?php
+
+		if(count($cart)) {
+			?>
 			<div class="grid gap">
 				<div class="col-6">
 					<div class="card soft">
@@ -44,9 +49,21 @@ $cart_items = getCartItems();
 				<div class="col-6">
 					<div class="card soft flat">
 						<?= cartTotals() ?>
+					<div class="card-section">
+            			<a href="checkout.php" class="form-button">Checkout</a>
+        				</div>			
 					</div>
 				</div>
 			</div>
+			<?php
+		} else { 
+			?>
+			<div class="card soft"> 
+				<h3>No Items in Cart</h3>
+			</div>
+			<?php
+		}
+		?>
             		<a href="product_list.php">Continue Shopping</a>
 
             		<a href="checkout.php">Proceed to Checkout</a>
