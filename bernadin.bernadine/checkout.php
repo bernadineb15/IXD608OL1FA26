@@ -161,10 +161,9 @@ $cart_items = getCartItems();
 
 
 
-                            <button type="submit" class="form-button">
-                                Place Order
-                            </button>
-
+                            <div class="col-7">
+                            <a href="confirmation.php" class="form-button">Place Order</a>
+                            </div>  
                         </form>
 
                         <p>
@@ -175,7 +174,6 @@ $cart_items = getCartItems();
 
                 </div>
 
-                <!-- ORDER SUMMARY -->
                 <div class="col-5">
 
                     <div class="card soft">
